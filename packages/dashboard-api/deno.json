@@ -4,7 +4,7 @@
   "exports": "./src/mod.ts",
   "imports": {
     "@conveyor/shared": "jsr:@conveyor/shared@^1.0.0",
-    "hono": "npm:hono@^4"
+    "hono": "npm:hono@^5.0.0"
   },
   "publish": {
     "include": ["src/**/*.ts", "deno.json", "README.md", "LICENSE"]
